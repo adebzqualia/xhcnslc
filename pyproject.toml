@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "positive-balance-kpi"
+version = "1.1.0"
+description = "Recreate audited positive-balance KPI reports from the Base worksheet alone"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["openpyxl>=3.1.5,<4"]
+
+[project.scripts]
+positive-balance-kpi = "positive_balance_kpi.cli:main"
+belgium-kpi = "positive_balance_kpi.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["positive_balance_kpi*", "belgium_kpi*"]
+
+[tool.setuptools.package-data]
+positive_balance_kpi = ["rules.json"]

@@ -1,0 +1,64 @@
+{
+  "description": "Actual CLI folder processing of synthetic Base-only country workbooks after the generic package rename.",
+  "fixtures_are_synthetic": true,
+  "only_Base_worksheet_in_each_fixture": true,
+  "command": "python -m positive_balance_kpi countries --output-dir reports --country-from-filename --reporting-date 2026-09-30 --stock-year 2026 --currency EUR --amount-unit units",
+  "exit_code": 0,
+  "batch_summary": {
+    "total": 3,
+    "ok": 0,
+    "partial": 3,
+    "errors": 0
+  },
+  "files": [
+    {
+      "filename": "FRANCE.xlsx",
+      "country": "FRANCE",
+      "records": 9,
+      "stock_amount": 560,
+      "other_sheets_read": false,
+      "completeness": "partial",
+      "missing_manual_inputs": 4,
+      "unavailable_output_cells": 15
+    },
+    {
+      "filename": "GERMANY.xlsx",
+      "country": "GERMANY",
+      "records": 9,
+      "stock_amount": 560,
+      "other_sheets_read": false,
+      "completeness": "partial",
+      "missing_manual_inputs": 4,
+      "unavailable_output_cells": 15
+    },
+    {
+      "filename": "UNITED_KINGDOM.xlsx",
+      "country": "UNITED_KINGDOM",
+      "records": 9,
+      "stock_amount": 560,
+      "other_sheets_read": false,
+      "completeness": "partial",
+      "missing_manual_inputs": 4,
+      "unavailable_output_cells": 15
+    }
+  ],
+  "every_metric_identical_across_country_labels": true,
+  "country_labels_equal_exact_filename_stems": true,
+  "non_eur_thousands_case": {
+    "country": "UNITED_KINGDOM",
+    "unit": {
+      "kind": "amount",
+      "currency": "GBP",
+      "scale": 1000
+    },
+    "raw_metric_values_unchanged": true,
+    "currency_label_warning_present": true
+  },
+  "manual_dependency_resolution": {
+    "no_manual_inputs": 15,
+    "G34_explicitly_supplied": 6,
+    "all_four_inputs_explicitly_supplied": 0,
+    "all_four_inputs_report_status": "complete",
+    "explanation": "The 15 partial outputs arise from six historical input/ratio cells and nine manual-refund input/dependent cells. They are expected missing information, not a country-file processing failure."
+  }
+}

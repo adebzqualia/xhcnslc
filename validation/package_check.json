@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "version": "1.1.0",
+  "wheel": "positive_balance_kpi-1.1.0-py3-none-any.whl",
+  "generic_module_loaded_from_wheel": true,
+  "rule_configuration_included": true,
+  "legacy_api_alias_same_function": true,
+  "no_stale_legacy_rules_in_wheel": true,
+  "wheel_output_identical_to_source_output": true
+}

@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "comparison": "Archived v1.0 sample versus v1.1 generic namespace and targeted metadata warning handling",
+  "baseline_archive": "kpi_from_base.zip",
+  "baseline_archive_sha256": "74809199268022a1332e458a96185e857cc2a8741f986bf7577589f9740c7997",
+  "baseline_sample_sha256": "9933a5651de64e155c7488929fb30a1b73a13992d7dcf32ad2fa66b8273a35c9",
+  "current_sample_sha256": "8c6c754d6fa47a5695b86ef02265b6cb46e4a11f8181d6d1d5be65adfce3ca5a",
+  "parameters": {
+    "reporting_date": "2026-09-30T00:00:00",
+    "currency": "EUR",
+    "country": "Belgium",
+    "stock_year": 2026,
+    "amount_unit": "units"
+  },
+  "checks": {
+    "kpis_unchanged_from_v1_0": true,
+    "date_helpers_unchanged_from_v1_0": true,
+    "statistics_unchanged_from_v1_0": true,
+    "issues_unchanged_from_v1_0": true,
+    "completeness_unchanged_from_v1_0": true,
+    "full_and_base_only_kpis_identical": true,
+    "full_and_base_only_helpers_identical": true,
+    "full_and_base_only_statistics_identical": true,
+    "full_and_base_only_issues_identical": true,
+    "full_and_base_only_completeness_identical": true,
+    "full_workbook_warning_console_quiet": true,
+    "base_only_warning_console_quiet": true,
+    "known_print_area_warning_recorded_once": true,
+    "base_only_has_no_print_area_warning": true,
+    "all_229_reference_formulas_match_cached_values": true,
+    "all_301_reference_kpi_cells_preserved": true,
+    "no_unexpected_runtime_comparison_failures": true
+  },
+  "ignored_full_workbook_metadata_warnings": [
+    {
+      "code": "UNUSED_PRINT_AREA_IGNORED",
+      "message": "Print area cannot be set to Defined name: KPI_2!$A:$H."
+    }
+  ],
+  "ignored_base_only_metadata_warnings": [],
+  "visible_full_workbook_warnings": [],
+  "visible_base_only_warnings": [],
+  "non_calculation_metadata": {
+    "previous_template_id": "belgium-positive-balances",
+    "current_template_id": "positive-balance-reference-v1",
+    "previous_schema_version": "1.0",
+    "current_schema_version": "1.0",
+    "added_reader_metadata_fields": [
+      "ignored_workbook_metadata_warnings"
+    ]
+  },
+  "reference_formula_validation": {
+    "formula_cells": 229,
+    "summary": {
+      "match": 229,
+      "runtime_match": 190,
+      "runtime_expected_unavailable": 11
+    },
+    "runtime_literal_comparison": {
+      "match": 99,
+      "expected_unavailable": 1
+    }
+  },
+  "base_only_coverage": {
+    "reference_nonempty_kpi_cells": 301,
+    "source_kpi_formula_cells": 201,
+    "source_kpi_literal_cells": 100,
+    "runtime_kpi_cells": 304,
+    "added_manual_placeholders": [
+      "KPI_2!C20",
+      "KPI_2!D20",
+      "KPI_2!E20"
+    ],
+    "sections_per_kpi": {
+      "KPI_1": 2,
+      "KPI_2": 2,
+      "KPI_3": 2
+    }
+  }
+}
